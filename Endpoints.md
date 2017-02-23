@@ -1,8 +1,8 @@
 /search/guild/{guildname}
-[Epic, Shannon Estuary, Todesgilde, SuperGilde, .....]
+`[Epic, Shannon Estuary, Todesgilde, SuperGilde, .....]`
 
 /search/player/{playername}
-[Hans, Peter, Klaus, Leot, .....]
+`[Hans, Peter, Klaus, Leot, .....]`
 
 /player/{playername}
 `{`
@@ -29,17 +29,64 @@
 
 
 /guild/{guildname}
+{
+  "aachen": {
+      "Name": "Aachen",
+    `"Realm": "HIBERNIA",`
+    `"Xp": 1590620,`
+    `"Rp": 0,`
+    `"RpLastWeek":0,`
+    `"RpLastDay":0,`
+    `"XpLastWeek":0,`
+    `"XpLastDay":0,`
+    "Members":[Hans, Peter,Paul....]
+   }
+}
 
-/toplastweekrp/guilds
-/toplastweekrp/players
-/toplastdayrp/guilds
-/toplastdayrp/players
-/toptotalrp/guilds
-/toptotalrp/players
 
-/toplastweekxp/guilds
-/toplastweekxp/players
-/toplastdayxp/guilds
-/toplastdayxp/players
-/toptotalxp/guilds
-/toptotalxp/players
+/toplastweekrp/guilds (sorted array descending)
+
+[
+  {
+      "Name": "Aachen",
+    `"Realm": "HIBERNIA",`
+    `"Xp": 1590620,`
+    `"Rp": 0,`
+    `"RpLastWeek":0,`
+    `"RpLastDay":0,`
+    `"XpLastWeek":0,`
+    `"XpLastDay":0,`},
+
+  {
+      "Name": "Aachen",
+    `"Realm": "HIBERNIA",`
+    `"Xp": 1590620,`
+    `"Rp": 0,`
+    `"RpLastWeek":0,`
+    `"RpLastDay":0,`
+    `"XpLastWeek":0,`
+    `"XpLastDay":0,`},
+....
+  {
+      "Name": "Aachen",
+    `"Realm": "HIBERNIA",`
+    `"Xp": 1590620,`
+    `"Rp": 0,`
+    `"RpLastWeek":0,`
+    `"RpLastDay":0,`
+    `"XpLastWeek":0,`
+    `"XpLastDay":0,`}
+]
+
+/toplastweekrp/players (sorted array descending)
+/toplastdayrp/guilds (sorted array descending)
+/toplastdayrp/players (sorted array descending)
+/toptotalrp/guilds (sorted array descending)
+/toptotalrp/players (sorted array descending)
+
+/toplastweekxp/guilds (sorted array descending)
+/toplastweekxp/players (sorted array descending)
+/toplastdayxp/guilds (sorted array descending)
+/toplastdayxp/players (sorted array descending)
+/toptotalxp/guilds (sorted array descending)
+/toptotalxp/players (sorted array descending)
