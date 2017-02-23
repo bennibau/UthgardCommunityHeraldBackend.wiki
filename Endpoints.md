@@ -3,9 +3,11 @@
 `[Epic, Shannon Estuary, Todesgilde, SuperGilde, .....]`
 
 **/search/player/{playername}**
+
 `[Hans, Peter, Klaus, Leot, .....]`
 
 **/player/{playername}**
+
 `{`
   `"aachen": {`
     `"Name": "Aachen",`
@@ -30,6 +32,7 @@
 
 
 **/guild/{guildname}**
+
 {
   "aachen": {
       "Name": "Aachen",
@@ -80,14 +83,25 @@
 ]
 
 **/toplastweekrp/players (sorted array descending)**
+
 **/toplastdayrp/guilds (sorted array descending)**
+
 **/toplastdayrp/players (sorted array descending)**
+
 **/toptotalrp/guilds (sorted array descending)**
+
 **/toptotalrp/players (sorted array descending)**
 
+
 **/toplastweekxp/guilds (sorted array descending)**
+
 **/toplastweekxp/players (sorted array descending)**
+
 **/toplastdayxp/guilds (sorted array descending)**
+
 **/toplastdayxp/players (sorted array descending)**
+
 **/toptotalxp/guilds (sorted array descending)**
+
 **/toptotalxp/players (sorted array descending)**
+
