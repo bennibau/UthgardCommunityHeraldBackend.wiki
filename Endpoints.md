@@ -1,10 +1,11 @@
-/search/guild/{guildname}
+**/search/guild/{guildname}**
+
 `[Epic, Shannon Estuary, Todesgilde, SuperGilde, .....]`
 
-/search/player/{playername}
+**/search/player/{playername}**
 `[Hans, Peter, Klaus, Leot, .....]`
 
-/player/{playername}
+**/player/{playername}**
 `{`
   `"aachen": {`
     `"Name": "Aachen",`
@@ -28,7 +29,7 @@
 
 
 
-/guild/{guildname}
+**/guild/{guildname}**
 {
   "aachen": {
       "Name": "Aachen",
@@ -44,7 +45,7 @@
 }
 
 
-/toplastweekrp/guilds (sorted array descending)
+**/toplastweekrp/guilds (sorted array descending)**
 
 [
   {
@@ -78,15 +79,15 @@
     `"XpLastDay":0,`}
 ]
 
-/toplastweekrp/players (sorted array descending)
-/toplastdayrp/guilds (sorted array descending)
-/toplastdayrp/players (sorted array descending)
-/toptotalrp/guilds (sorted array descending)
-/toptotalrp/players (sorted array descending)
+**/toplastweekrp/players (sorted array descending)**
+**/toplastdayrp/guilds (sorted array descending)**
+**/toplastdayrp/players (sorted array descending)**
+**/toptotalrp/guilds (sorted array descending)**
+**/toptotalrp/players (sorted array descending)**
 
-/toplastweekxp/guilds (sorted array descending)
-/toplastweekxp/players (sorted array descending)
-/toplastdayxp/guilds (sorted array descending)
-/toplastdayxp/players (sorted array descending)
-/toptotalxp/guilds (sorted array descending)
-/toptotalxp/players (sorted array descending)
+**/toplastweekxp/guilds (sorted array descending)**
+**/toplastweekxp/players (sorted array descending)**
+**/toplastdayxp/guilds (sorted array descending)**
+**/toplastdayxp/players (sorted array descending)**
+**/toptotalxp/guilds (sorted array descending)**
+**/toptotalxp/players (sorted array descending)**
